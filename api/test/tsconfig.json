@@ -1,0 +1,15 @@
+{
+    "compilerOptions": {
+        "target": "es2022",
+        "module": "node20",
+        "esModuleInterop": true,
+        "strict": true,
+        "allowImportingTsExtensions": true,
+        "noEmit": true
+    },
+    "include": [
+        "../custom-typings/*.d.ts",
+        "../src/**/*.ts",
+        "**/*.ts"
+    ]
+}

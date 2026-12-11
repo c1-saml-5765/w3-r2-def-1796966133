@@ -1,0 +1,15 @@
+{
+    "compilerOptions": {
+        "target": "es2017",
+        "module": "commonjs",
+        "outDir": "./dist/",
+        "sourceMap": true,
+        "declaration": true,
+
+        "strict": true,
+        "incremental": true,
+    },
+    "include": [
+      "src/**/*.ts"
+    ]
+}
